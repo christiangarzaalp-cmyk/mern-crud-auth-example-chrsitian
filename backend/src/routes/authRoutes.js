@@ -1,0 +1,1 @@
+// Aqui vamos a escribir las rutas de autenticación, como el registro, inicio de sesión y cierre de sesión.
